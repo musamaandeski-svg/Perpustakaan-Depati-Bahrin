@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perpustakaan Depati Bahrin - Portal Literasi Masyarakat</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-text">
+                    <h1>Perpustakaan Depati Bahrin</h1>
+                    <span>Portal Literasi dan Ilmu Pengetahuan</span>
+                </div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="#" class="nav-link" data-page="home-page">Beranda</a></li>
+                    <li><a href="#" class="nav-link" data-page="about-page">Tentang</a></li>
+                    <li><a href="#" class="nav-link" data-page="collections-page">Koleksi</a></li>
+                    <li><a href="#" class="nav-link" data-page="services-page">Layanan</a></li>
+                    <li><a href="#" class="nav-link" data-page="contact-page">Kontak</a></li>
+                    <li><a href="#" class="btn btn-outline">Login Anggota</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Home Page -->
+    <div id="home-page" class="page-content">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container hero-content">
+                <h2>Selamat Datang di Perpustakaan Depati Bahrin</h2>
+                <p>Membangun masyarakat cerdas melalui literasi dan ilmu pengetahuan. Temukan dunia dalam setiap halaman buku.</p>
+                <div class="hero-buttons">
+                    <a href="#" class="btn btn-primary nav-link" data-page="collections-page">Jelajahi Koleksi</a>
+                    <a href="#" class="btn btn-outline nav-link" data-page="membership-page">Daftar Anggota</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features">
+            <div class="container">
+                <h2 class="section-title">Layanan Unggulan Kami</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                        <h3>Koleksi Lengkap</h3>
+                        <p>Ribuan buku dari berbagai genre dan disiplin ilmu tersedia untuk memenuhi kebutuhan literasi Anda.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-laptop"></i>
+                        </div>
+                        <h3>Akses Digital</h3>
+                        <p>Nikmati akses ke e-book, jurnal online, dan database pengetahuan dari mana saja.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Komunitas Pembaca</h3>
+                        <p>Bergabunglah dengan klub buku dan diskusi literasi untuk berbagi pengetahuan.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Collection Section -->
+        <section class="collection">
+            <div class="container">
+                <h2 class="section-title">Koleksi Terbaru</h2>
+                <div class="collection-grid">
+                    <div class="book-card">
+                        <div class="book-image">
+                            <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Book Cover">
+                        </div>
+                        <div class="book-info">
+                            <h3>Seni Membaca Kehidupan</h3>
+                            <div class="book-meta">
+                                <span>Penulis: Ahmad Dahlan</span>
+                                <span>2023</span>
+                            </div>
+                            <a href="#" class="btn btn-outline">Detail Buku</a>
+                        </div>
+                    </div>
+                    
+                    <div class="book-card">
+                        <div class="book-image">
+                            <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Book Cover">
+                        </div>
+                        <div class="book-info">
+                            <h3>Sejarah Nusantara</h3>
+                            <div class="book-meta">
+                                <span>Penulis: Riana Dewi</span>
+                                <span>2022</span>
+                            </div>
+                            <a href="#" class="btn btn-outline">Detail Buku</a>
+                        </div>
+                    </div>
+                    
+                    <div class="book-card">
+                        <div class="book-image">
+                            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Book Cover">
+                        </div>
+                        <div class="book-info">
+                            <h3>Teknologi Masa Depan</h3>
+                            <div class="book-meta">
+                                <span>Penulis: Budi Santoso</span>
+                                <span>2023</span>
+                            </div>
+                            <a href="#" class="btn btn-outline">Detail Buku</a>
+                        </div>
+                    </div>
+                    
+                    <div class="book-card">
+                        <div class="book-image">
+                            <img src="https://images.unsplash.com/photo-1457369804613-52c61a468e7d?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Book Cover">
+                        </div>
+                        <div class="book-info">
+                            <h3>Filsafat Kehidupan</h3>
+                            <div class="book-meta">
+                                <span>Penulis: Sari Wulandari</span>
+                                <span>2022</span>
+                            </div>
+                            <a href="#" class="btn btn-outline">Detail Buku</a>
+                        </div>
+                    </div>
+                </div>
+                <div style="text-align: center; margin-top: 40px;">
+                    <a href="#" class="btn btn-primary nav-link" data-page="collections-page">Lihat Semua Koleksi</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services">
+            <div class="container">
+                <h2 class="section-title">Layanan Perpustakaan</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-book-reader"></i>
+                        </div>
+                        <h3>Peminjaman Buku</h3>
+                        <p>Layanan peminjaman buku dengan sistem yang mudah dan fleksibel untuk semua anggota.</p>
+                        <a href="#" class="btn btn-outline nav-link" data-page="service-detail-page" data-service="peminjaman">Selengkapnya</a>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-desktop"></i>
+                        </div>
+                        <h3>Akses Internet</h3>
+                        <p>Free WiFi dan komputer dengan akses internet untuk penelitian dan belajar.</p>
+                        <a href="#" class="btn btn-outline nav-link" data-page="service-detail-page" data-service="internet">Selengkapnya</a>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                        </div>
+                        <h3>Ruang Belajar</h3>
+                        <p>Ruang belajar yang nyaman dan kondusif untuk individu maupun kelompok.</p>
+                        <a href="#" class="btn btn-outline nav-link" data-page="service-detail-page" data-service="ruang-belajar">Selengkapnya</a>
+                    </div>
+                </div>
+                <div style="text-align: center; margin-top: 40px;">
+                    <a href="#" class="btn btn-primary nav-link" data-page="services-page">Semua Layanan</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about">
+            <div class="container">
+                <h2 class="section-title">Tentang Perpustakaan Depati Bahrin</h2>
+                <div class="about-content">
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1568667256549-094345857637?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Perpustakaan Depati Bahrin">
+                    </div>
+                    <div class="about-text">
+                        <h2>Wawasan Sejarah dan Masa Depan</h2>
+                        <p>Perpustakaan Depati Bahrin didirikan pada tahun 1985 dengan misi meningkatkan minat baca dan literasi masyarakat. Selama lebih dari tiga dekade, kami telah berkembang menjadi pusat pengetahuan dan budaya yang melayani ribuan anggota setiap tahun.</p>
+                        <a href="#" class="btn btn-primary nav-link" data-page="about-page">Selengkapnya</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <h3>15,000+</h3>
+                        <p>Judul Buku</p>
+                    </div>
+                    
+                    <div class="stat-item">
+                        <h3>5,200+</h3>
+                        <p>Anggota Aktif</p>
+                    </div>
+                    
+                    <div class="stat-item">
+                        <h3>240+</h3>
+                        <p>Program Tahunan</p>
+                    </div>
+                    
+                    <div class="stat-item">
+                        <h3>38</h3>
+                        <p>Tahun Melayani</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact">
+            <div class="container">
+                <h2 class="section-title">Hubungi Kami</h2>
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <h3>Informasi Kontak</h3>
+                        
+                        <div class="contact-detail">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4>Alamat</h4>
+                                <p>Jalan Pendidikan No. 123, Kota Pangkalpinang, Kepulauan Bangka Belitung</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-detail">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4>Telepon</h4>
+                                <p>(0717) 123456</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-detail">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@depatibahrinlibrary.id</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form">
+                        <h3>Kirim Pesan</h3>
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Nama Lengkap</label>
+                                <input type="text" id="name" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">Subjek</label>
+                                <input type="text" id="subject" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Pesan</label>
+                                <textarea id="message" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Perpustakaan Depati Bahrin</h3>
+                    <p>Portal literasi dan ilmu pengetahuan masyarakat Bangka Belitung. Menyediakan akses terhadap pengetahuan, informasi, dan karya kreatif.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Link Cepat</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" class="nav-link" data-page="home-page">Beranda</a></li>
+                        <li><a href="#" class="nav-link" data-page="about-page">Tentang Kami</a></li>
+                        <li><a href="#" class="nav-link" data-page="collections-page">Koleksi Buku</a></li>
+                        <li><a href="#" class="nav-link" data-page="services-page">Layanan</a></li>
+                        <li><a href="#" class="nav-link" data-page="contact-page">Kontak</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Jam Operasional</h3>
+                    <p>Senin - Jumat: 08.00 - 18.00 WIB</p>
+                    <p>Sabtu: 08.00 - 16.00 WIB</p>
+                    <p>Minggu: 09.00 - 15.00 WIB</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Hubungi Kami</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Jalan Pendidikan No. 123, Pangkalpinang</p>
+                    <p><i class="fas fa-phone"></i> (0717) 123456</p>
+                    <p><i class="fas fa-envelope"></i> info@depatibahrinlibrary.id</p>
+                    
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Perpustakaan Depati Bahrin. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
